@@ -41,7 +41,7 @@ word_of_the_day = 'metal'
 
 i = 1
 
-while i < 6 :
+while i <= 6 :
 
     print(f"type 5 letter word. attempt {i} ")
     user_input = input()
